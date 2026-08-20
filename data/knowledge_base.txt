@@ -1,0 +1,109 @@
+AI/ML Career Knowledge Base
+
+AI Engineer:
+An AI Engineer designs, develops, integrates, and deploys artificial intelligence systems. Common responsibilities include building machine learning pipelines, working with pretrained models, integrating LLMs, developing AI applications, evaluating model performance, and deploying AI solutions. Important skills include Python, machine learning, deep learning, APIs, data processing, model evaluation, and software engineering.
+
+Machine Learning Engineer:
+A Machine Learning Engineer develops and productionizes machine learning models. Responsibilities commonly include data preprocessing, feature engineering, model training, hyperparameter tuning, model evaluation, pipeline development, deployment, monitoring, and optimization. Important skills include Python, NumPy, Pandas, scikit-learn, SQL, statistics, machine learning algorithms, model evaluation, and MLOps concepts.
+
+Generative AI Engineer:
+A Generative AI Engineer develops applications using large language models and other generative AI technologies. Common responsibilities include prompt engineering, RAG implementation, embeddings, vector databases, LLM integration, model evaluation, AI agents, API integration, and application deployment. Important technologies include Python, Transformers, Hugging Face, LangChain or similar frameworks, vector databases, LLM APIs, and cloud platforms.
+
+Python:
+Python is one of the primary programming languages used in AI and machine learning. Important Python skills for AI/ML roles include variables, data types, conditional statements, loops, functions, modules, exception handling, object-oriented programming, file handling, APIs, and working with libraries. Candidates should be comfortable writing clean, reusable, and maintainable Python code.
+
+NumPy:
+NumPy provides numerical computing capabilities for Python. It is commonly used for arrays, matrices, mathematical operations, vectorized computation, and numerical preprocessing in machine learning workflows. Knowledge of NumPy is useful for understanding how numerical data is represented and manipulated.
+
+Pandas:
+Pandas is widely used for data manipulation and analysis. Important skills include creating DataFrames, reading CSV and Excel files, filtering data, handling missing values, grouping data, merging datasets, transforming columns, and performing exploratory data analysis.
+
+SQL:
+SQL is important for accessing and manipulating structured data. AI and ML engineers may use SQL to retrieve training data, join tables, filter records, aggregate information, and perform data analysis. Important concepts include SELECT, WHERE, GROUP BY, ORDER BY, JOINs, subqueries, aggregate functions, and window functions.
+
+Machine Learning Fundamentals:
+Machine learning involves training algorithms to identify patterns in data and make predictions or decisions. Core concepts include supervised learning, unsupervised learning, classification, regression, clustering, feature engineering, model training, validation, testing, overfitting, underfitting, and generalization.
+
+Supervised Learning:
+Supervised learning uses labeled data to learn a mapping between input features and target outputs. Common algorithms include linear regression, logistic regression, decision trees, random forests, gradient boosting, support vector machines, and k-nearest neighbors.
+
+Unsupervised Learning:
+Unsupervised learning works with data without predefined target labels. Common applications include clustering, dimensionality reduction, anomaly detection, and discovering hidden patterns. Common techniques include K-Means clustering, hierarchical clustering, PCA, and DBSCAN.
+
+Model Evaluation:
+Model evaluation measures how well a machine learning model performs on unseen data. Classification metrics include accuracy, precision, recall, F1-score, ROC-AUC, and confusion matrix. Regression metrics include MAE, MSE, RMSE, and R-squared. The appropriate metric depends on the business problem and data characteristics.
+
+Feature Engineering:
+Feature engineering involves creating, transforming, selecting, or encoding input variables to improve machine learning performance. Common techniques include scaling, normalization, categorical encoding, handling missing values, feature selection, transformations, and creating domain-specific features.
+
+Deep Learning:
+Deep learning uses neural networks with multiple layers to learn complex patterns. Important concepts include neurons, activation functions, loss functions, backpropagation, optimizers, epochs, batches, regularization, and neural network architectures. Common frameworks include PyTorch and TensorFlow.
+
+Natural Language Processing:
+NLP focuses on enabling computers to process and understand human language. Important concepts include tokenization, text preprocessing, embeddings, sequence modeling, attention mechanisms, transformers, sentiment analysis, text classification, information extraction, and language generation.
+
+Large Language Models:
+Large Language Models are neural network models trained on large collections of text and capable of generating and understanding natural language. LLM applications commonly involve prompting, context management, retrieval, tool use, evaluation, and integration through APIs.
+
+Transformers:
+Transformers are neural network architectures based on attention mechanisms and are fundamental to modern language models. Important concepts include self-attention, multi-head attention, positional information, encoder and decoder architectures, tokenization, and transformer-based pretrained models.
+
+Embeddings:
+Embeddings represent text or other information as numerical vectors in a high-dimensional space. Similar pieces of information can have similar vector representations. Embeddings are commonly used for semantic search, document retrieval, recommendation systems, clustering, and RAG systems.
+
+Retrieval-Augmented Generation:
+Retrieval-Augmented Generation, or RAG, combines information retrieval with a large language model. Instead of relying only on the model's pretrained knowledge, the system retrieves relevant information from an external knowledge source and provides that information as context to the LLM before generating a response. RAG is useful when applications need domain-specific, current, or private information.
+
+RAG Chunking:
+Chunking divides large documents into smaller pieces before creating embeddings. Smaller chunks make retrieval more targeted because the vector database can retrieve specific sections instead of entire documents. Chunk size and overlap should be selected according to the type and structure of the documents.
+
+Vector Databases:
+Vector databases store numerical vector representations and allow systems to search for semantically similar information. They are commonly used in RAG applications. Examples include FAISS, Chroma, Pinecone, Weaviate, and Milvus.
+
+FAISS:
+FAISS is a library for efficient similarity search and clustering of dense vectors. In a RAG application, document chunks can be converted into embeddings and stored in a FAISS index. When a user asks a question, the query can also be embedded and compared against the stored vectors to retrieve the most relevant chunks.
+
+Semantic Retrieval:
+Semantic retrieval finds information based on meaning rather than only exact keyword matching. The user's query is converted into an embedding and compared with document embeddings. The most similar chunks are retrieved and supplied to the language model as context.
+
+Prompt Engineering:
+Prompt engineering involves designing instructions and context that guide an LLM toward useful and reliable outputs. Important techniques include clear instructions, role definition, providing context, specifying output format, few-shot examples, structured prompts, and grounding responses in retrieved information.
+
+LLM Hallucination:
+An LLM hallucination occurs when a model generates information that is incorrect, unsupported, or not present in the available evidence. RAG can reduce hallucinations by providing relevant external context, but retrieval quality, prompt design, and model behavior still need to be evaluated.
+
+LLM Evaluation:
+LLM applications should be evaluated for correctness, relevance, groundedness, consistency, latency, and usefulness. RAG systems should also evaluate whether the correct documents are retrieved and whether the generated answer is supported by the retrieved context.
+
+AI Agents:
+AI agents are systems that use language models to reason about tasks, select tools or actions, retrieve information, and execute multi-step workflows. Agent systems may combine LLMs with APIs, databases, search systems, code execution, memory, and external tools.
+
+APIs:
+APIs allow applications to communicate with external services. AI applications commonly use APIs to access LLMs, databases, authentication systems, cloud services, and other software. Python libraries such as requests can be used to interact with REST APIs.
+
+MLOps:
+MLOps applies software engineering and operational practices to machine learning systems. Important concepts include model versioning, experiment tracking, data pipelines, deployment, monitoring, reproducibility, CI/CD, and model lifecycle management.
+
+Cloud and Deployment:
+AI applications can be deployed using cloud platforms and application hosting services. Important concepts include containers, environment variables, APIs, authentication, logging, monitoring, and scalable deployment. Streamlit can be used to create interactive Python-based AI applications.
+
+Streamlit:
+Streamlit is a Python framework for building interactive data and AI applications. It can be used to create interfaces for uploading resumes, displaying extracted text, collecting user input, calling AI models, and presenting career analysis results.
+
+AI Resume Analysis:
+AI resume analysis involves extracting information from a resume and evaluating the candidate's skills, experience, education, projects, and technologies against target career requirements. A useful system can identify strengths, missing skills, relevant job roles, skill gaps, and recommendations for improvement.
+
+Resume Skill Gap Analysis:
+Skill gap analysis compares a candidate's existing skills with the skills expected for a target role. The system should identify skills already demonstrated, important missing skills, partially demonstrated skills, and recommended learning areas. The comparison should be based on evidence from the resume and relevant career knowledge.
+
+Career Recommendation:
+Career recommendation systems can use resume information, skills, experience, projects, education, and retrieved career knowledge to identify suitable roles. Recommendations should consider both the candidate's current capabilities and the skills required for potential target roles.
+
+AI/ML Interview Preparation:
+AI and machine learning interviews commonly evaluate Python, SQL, statistics, machine learning fundamentals, model evaluation, problem solving, system design, project understanding, and practical implementation. Generative AI roles may additionally evaluate LLMs, RAG, embeddings, vector databases, prompt engineering, agents, and LLM evaluation.
+
+Entry-Level AI/ML Candidate:
+Entry-level AI/ML candidates should demonstrate strong programming fundamentals, practical machine learning knowledge, data handling skills, model evaluation, and project experience. For GenAI-focused roles, candidates benefit from demonstrating LLM application development, RAG, embeddings, vector databases, prompt engineering, and API integration through practical projects.
+
+Career Progression:
+A typical AI/ML career can progress from entry-level or junior engineering roles toward machine learning engineer, AI engineer, or specialized roles such as NLP engineer, computer vision engineer, or Generative AI engineer. Progression depends on technical depth, project experience, software engineering ability, system design knowledge, and real-world deployment experience.
